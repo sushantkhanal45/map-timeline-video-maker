@@ -1,6 +1,6 @@
 # Map Timeline Video Maker
 
-Turn your travel history into a video. Import your Google Maps Timeline or a GPS track, and the page draws every trip on a 3D globe, stops at the places you visited, and gives you a vertical MP4 ready for Reels, Shorts and TikTok.
+Turn your travel history into a video. Import your Google Maps Timeline or a GPS track, and the page draws every trip on a 3D globe, stops at the places you visited, adds music, and gives you a vertical MP4 ready for Reels, Shorts, TikTok and stories.
 
 ![Map Timeline Video Maker](preview.png)
 
@@ -16,15 +16,16 @@ It is free, needs no account and no install. It runs in your browser.
 - Every trip drawn as a line, in date order
 - A stop at each main place, with its name, date and an optional photo
 - A running distance counter and a progress bar across the dates
+- A music track: your own song, or free music you search for in the app
 - A closing card with total kilometres, trips, days out, places, and distance by way of travel
 - A 1080 × 1920 MP4 at 30 or 60 frames per second
 
 ## How to use it
 
 1. Open [the app](https://map-timeline-generator.vercel.app/) in Chrome or Edge on a computer. It opens with made-up sample trips so you can see how it works.
-2. Under **Your trips**, choose your own file. It replaces the sample.
+2. Under **Your trips**, drop your file into the box, or click the box to choose it. It replaces the sample.
 3. Check the **Main places**. They are picked for you; rename, remove or add as you like.
-4. Pick a **Year**, a **Style**, and a **Video length** if you want a specific one.
+4. Pick a **Year**, a **Style**, a song under **Music**, and a **Video length**.
 5. Press **Preview** to watch it.
 6. Press **Export MP4**. The video downloads when rendering finishes.
 
@@ -58,8 +59,8 @@ The app works out your destinations on its own:
 You stay in control:
 
 - **Rename** a place by typing over its name.
-- **Remove** a place with its Remove button.
-- **Add** another spot found in your trips from the list, or type any place name.
+- **Remove** a place with its − button.
+- **Add** another spot found in your trips with the + button, or type any place name.
 - **Find main places automatically** picks them again from your trips.
 - **Add photo** shows your picture when the video reaches that place.
 
@@ -79,20 +80,38 @@ Your file can hold many years. The **Year** dropdown lists every year in it. Pic
 | Earth with labels | Flat satellite view with place names, an amber route and a big distance counter |
 | Black and white | Greyscale satellite with white lines and a yellow highlight |
 
+**Route colours** lets you keep the colours of the style, give every trip its own colour, or colour the routes by way of travel.
+
+## Music
+
+- **Your own song** – drop an audio file into the music box.
+- **Free music** – type a word such as "calm" or "travel", press **Search**, and press **Use** on a result. The results come from [Openverse](https://openverse.org/) and only include songs whose licence allows use in a video.
+- **Start the song at** picks where in the song the video begins. **Volume** sets how loud it is.
+- The song fades in, fades out with the closing card, and starts again if it is shorter than the video.
+- If a song asks for credit, it is named on the closing card, and **Copy credit** copies the line for your caption.
+
+Free-music search allows only a few searches a day from one connection. A song from your computer always works.
+
 ## Timing
 
-- **Video length** – the total length in seconds. Leave it empty and the app decides.
+- **Video length** – 20, 30, 45 or 60 seconds. 60 seconds fits an Instagram or Facebook story. **As long as it needs** lets the app decide.
 - **Hold at each place** – how long the camera rests on each stop.
 - **Travel between places** – how long the routes take to draw.
 - **Frame rate** – 30 or 60 fps.
 
-If the length you ask for is too short for the number of places, the app tells you the shortest it can do.
+If the length you pick is too short for the number of places, the app tells you the shortest it can do.
+
+## Good to know
+
+- **A refresh does not lose your work.** Your trips, places, photos, song and settings stay while the tab is open. Closing the tab erases them.
+- **Light or dark.** The button at the top of the panel switches the theme, and the app remembers your choice.
+- **Save trips file** keeps your trips and renamed places on your own computer so you can load them again another day.
 
 ## Your privacy
 
-- Your files are read inside your browser. They are not uploaded and nothing is stored on a server.
-- The one thing sent out is the position of each main place, to OpenStreetMap, to look up its name. Untick **Look up place names** before importing to send nothing.
-- **Save trips file** keeps your trips and renamed places on your own computer so you can load them again later.
+- Your files are read inside your browser. They are not uploaded, and nothing is stored on a server.
+- The position of each main place is sent to OpenStreetMap to look up its name. Untick **Look up place names** before importing to send nothing.
+- If you search for music, the words you type go to Openverse, and the song you pick is downloaded from where it is hosted (Jamendo or Wikimedia Commons).
 
 ## Questions
 
@@ -106,13 +125,16 @@ Each frame waits for the map to load fully, so the video is sharp. A one-minute 
 Type over any name to fix it.
 
 **It picked places I don't care about.**
-Remove them, then use Add to bring in the ones you want.
+Remove them, then use + to bring in the ones you want.
+
+**Can I post a video with the free music?**
+The search only shows songs that allow it. Where a song asks for credit, paste the copied credit line into your caption.
 
 **Does it work on a phone?**
 The page opens, but exporting video needs a computer.
 
 ## Credits
 
-Maps and imagery © Esri and its data providers · Terrain © Mapterhorn · Place names © OpenStreetMap contributors
+Maps and imagery © Esri and its data providers · Terrain © Mapterhorn · Place names © OpenStreetMap contributors · Music search by Openverse
 
 Made with AI. The source code is not public.
