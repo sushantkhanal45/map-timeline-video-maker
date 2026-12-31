@@ -14,6 +14,7 @@ It is free, needs no account and no install. It runs in your browser.
 
 - An opening descent from space to where your trips are
 - Every trip drawn as a line, in date order
+- A camera that eases out of each stop and into the next, with no sudden jumps
 - A stop at each main place, with its name, date and an optional photo
 - A running distance counter and a progress bar across the dates
 - A music track: your own song, or free music you search for in the app
@@ -101,6 +102,18 @@ Free-music search allows only a few searches a day from one connection. A song f
 
 If the length you pick is too short for the number of places, the app tells you the shortest it can do.
 
+## On a phone
+
+The app rearranges itself for a phone screen:
+
+- **Preview on top.** The video stays in view while you change settings. The round button on it makes it bigger or smaller.
+- **Tap to play.** Tap the preview to play it, tap again to stop.
+- **Shortcuts.** A row under the preview jumps straight to Your trips, Dates, Main places, Titles, Style, Music or Timing.
+- **Buttons at the bottom.** Preview, Stop and Export MP4 are always within reach.
+- **Sideways.** Turn the phone and the settings sit on the left with the preview on the right.
+
+Exporting is heavy work and has only been tested on a computer. If it is slow or fails on your phone, set everything up there and export on a computer.
+
 ## Good to know
 
 - **A refresh does not lose your work.** Your trips, places, photos, song and settings stay while the tab is open. Closing the tab erases them.
@@ -131,7 +144,7 @@ Remove them, then use + to bring in the ones you want.
 The search only shows songs that allow it. Where a song asks for credit, paste the copied credit line into your caption.
 
 **Does it work on a phone?**
-Yes. On a phone the preview stays at the top, a row of shortcuts jumps between the sections, and the play and export buttons stay at the bottom. Tap the preview to play or stop it. Exporting is heavy work and has only been tested on a computer, so use one if the export is slow or fails on your phone.
+Yes, see [On a phone](#on-a-phone). Exporting has only been tested on a computer.
 
 ## Credits
 
