@@ -14,13 +14,14 @@ It is free, needs no account and no install. It runs in your browser.
 
 - An opening descent from space to where your trips are
 - Every trip drawn as a line, in date order
+- A moving point that shows how you travelled: a car, bus, train, plane, bicycle, motorbike or walking icon
 - A camera that eases out of each stop and into the next, with no sudden jumps
 - A stop at each main place, with its name, date and an optional photo
 - A running distance counter and a progress bar across the dates
 - A music track: your own song, or free music you search for in the app
 - A closing card where your total kilometres count up, followed by trips, days out, places, your biggest day and longest trip, and a bar for each way of travel
 - An ending line, "More to explore", that arrives like a film title before the video fades to black
-- A 1080 × 1920 MP4 at 30 or 60 frames per second
+- A 1080 × 1920 MP4, or a quicker 720 × 1280 one, at 24, 30 or 60 frames per second
 
 ## How to use it
 
@@ -113,7 +114,8 @@ Free-music search allows only a few searches a day from one connection. A song f
 - **Video length** – 20, 30, 45 or 60 seconds. 60 seconds fits an Instagram or Facebook story. **As long as it needs** lets the app decide.
 - **Hold at each place** – how long the camera rests on each stop.
 - **Travel between places** – how long the routes take to draw.
-- **Frame rate** – 30 or 60 fps.
+- **Video size** – **1080p**, or **720p fast**. The smaller size exports much sooner; the satellite picture is slightly softer.
+- **Frame rate** – 24, 30 or 60 fps. Fewer frames export sooner.
 
 If the length you pick is too short for the number of places, the app tells you the shortest it can do.
 
@@ -127,7 +129,7 @@ The app rearranges itself for a phone screen:
 - **Buttons at the bottom.** Preview, Stop and Export MP4 are always within reach.
 - **Sideways.** Turn the phone and the settings sit on the left with the preview on the right.
 
-Exporting is heavy work and has only been tested on a computer. If it is slow or fails on your phone, set everything up there and export on a computer.
+**Exporting on a phone.** A phone starts on **720p fast** and **24 fps** (both under Timing), which make the export several times quicker than 1080p at 30 fps. Switch them back if you want the sharpest video and can wait. Exporting has still only been tested on a computer, so if it fails on your phone, export on a computer instead.
 
 ## Good to know
 
@@ -162,7 +164,7 @@ Remove them, then use + to bring in the ones you want.
 The search only shows songs that allow it. Where a song asks for credit, paste the copied credit line into your caption.
 
 **Does it work on a phone?**
-Yes, see [On a phone](#on-a-phone). Exporting has only been tested on a computer.
+Yes, see [On a phone](#on-a-phone). It starts on a smaller, faster video size there; exporting has only been tested on a computer.
 
 ## Credits
 
