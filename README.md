@@ -6,7 +6,7 @@ Turn your travel history into a video. Import your Google Maps Timeline or a GPS
 
 ## Open the app
 
-**The live link will be added here once the site is deployed.**
+### 👉 [map-timeline-generator.vercel.app](https://map-timeline-generator.vercel.app/)
 
 It is free, needs no account and no install. It runs in your browser.
 
@@ -21,7 +21,7 @@ It is free, needs no account and no install. It runs in your browser.
 
 ## How to use it
 
-1. Open the app in Chrome or Edge on a computer. It opens with made-up sample trips so you can see how it works.
+1. Open [the app](https://map-timeline-generator.vercel.app/) in Chrome or Edge on a computer. It opens with made-up sample trips so you can see how it works.
 2. Under **Your trips**, choose your own file. It replaces the sample.
 3. Check the **Main places**. They are picked for you; rename, remove or add as you like.
 4. Pick a **Year**, a **Style**, and a **Video length** if you want a specific one.
