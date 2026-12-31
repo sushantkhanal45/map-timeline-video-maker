@@ -18,7 +18,8 @@ It is free, needs no account and no install. It runs in your browser.
 - A stop at each main place, with its name, date and an optional photo
 - A running distance counter and a progress bar across the dates
 - A music track: your own song, or free music you search for in the app
-- A closing card with total kilometres, trips, days out, places, and distance by way of travel
+- A closing card where your total kilometres count up, followed by trips, days out, places, your biggest day and longest trip, and a bar for each way of travel
+- An ending line, "More to explore", that arrives like a film title before the video fades to black
 - A 1080 × 1920 MP4 at 30 or 60 frames per second
 
 ## How to use it
@@ -48,6 +49,14 @@ Export draws the video frame by frame, so it takes longer than the video itself.
 **Exporting on iPhone:** open Google Maps → your profile picture → Your timeline → the three dots → Location and privacy settings → Export Timeline data.
 
 No file yet? Download [`sample-timeline.json`](sample-timeline.json) from this page and import it to try things out.
+
+## How your routes are drawn
+
+The video shows only what your file recorded.
+
+- Google Maps Timeline saves a point every few minutes, not a continuous track. Where two points in a row are more than 2 km apart, the line stops and picks up again at the next point. Nothing is drawn across the gap, so you will not see straight lines cutting across the map.
+- A flight keeps its single line.
+- The distance counter uses the distance Google recorded for each trip, so the total stays right even where part of the line is missing.
 
 ## Main places
 
@@ -93,6 +102,12 @@ Your file can hold many years. The **Year** dropdown lists every year in it. Pic
 
 Free-music search allows only a few searches a day from one connection. A song from your computer always works.
 
+## Titles and the ending
+
+- **Title** and **Year** appear at the start and stay at the top of the video. The year fills itself in from the dates you picked.
+- **Closing line** is the last thing in the video. It starts as "More to explore"; type your own to change it, or clear it to leave it out.
+- The closing line arrives like a film title: the letters rise out of a blur one by one, a thin line draws out underneath, and the video ends on a short fade to black.
+
 ## Timing
 
 - **Video length** – 20, 30, 45 or 60 seconds. 60 seconds fits an Instagram or Facebook story. **As long as it needs** lets the app decide.
@@ -136,6 +151,9 @@ Each frame waits for the map to load fully, so the video is sharp. A one-minute 
 
 **The place names are wrong or too general.**
 Type over any name to fix it.
+
+**Why are there gaps in my route?**
+Your file has no points there. See [How your routes are drawn](#how-your-routes-are-drawn).
 
 **It picked places I don't care about.**
 Remove them, then use + to bring in the ones you want.
