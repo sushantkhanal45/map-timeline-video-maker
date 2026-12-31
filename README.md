@@ -22,8 +22,8 @@ It is free, needs no account and no install. It runs in your browser.
 
 ## How to use it
 
-1. Open [the app](https://map-timeline-generator.vercel.app/) in Chrome or Edge on a computer. It opens with made-up sample trips so you can see how it works.
-2. Under **Your trips**, drop your file into the box, or click the box to choose it. It replaces the sample.
+1. Open [the app](https://map-timeline-generator.vercel.app/) in Chrome or Edge, on a computer or a phone. It opens with made-up sample trips so you can see how it works.
+2. Under **Your trips**, drop your file into the box, or click or tap the box to choose it. It replaces the sample.
 3. Check the **Main places**. They are picked for you; rename, remove or add as you like.
 4. Pick a **Year**, a **Style**, a song under **Music**, and a **Video length**.
 5. Press **Preview** to watch it.
@@ -131,7 +131,7 @@ Remove them, then use + to bring in the ones you want.
 The search only shows songs that allow it. Where a song asks for credit, paste the copied credit line into your caption.
 
 **Does it work on a phone?**
-The page opens, but exporting video needs a computer.
+Yes. On a phone the preview stays at the top, a row of shortcuts jumps between the sections, and the play and export buttons stay at the bottom. Tap the preview to play or stop it. Exporting is heavy work and has only been tested on a computer, so use one if the export is slow or fails on your phone.
 
 ## Credits
 
