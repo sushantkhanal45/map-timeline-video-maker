@@ -131,7 +131,9 @@ The app rearranges itself for a phone screen:
 - **Buttons at the bottom.** Preview, Stop and Export MP4 are always within reach.
 - **Sideways.** Turn the phone and the settings sit on the left with the preview on the right.
 
-**Exporting on a phone.** A phone starts on **720p fast** and **24 fps** (both under Timing), which make the export several times quicker than 1080p at 30 fps. Exporting at any size is also quicker than it used to be, because the app no longer waits on the map's fade effects between frames; the video looks the same. Switch the size and frame rate back if you want the sharpest video and can wait. Exporting has still only been tested on a computer, so if it fails on your phone, export on a computer instead.
+**Exporting on a phone.** A phone starts on **720p fast** and **24 fps** (both under Timing), which make the export several times quicker than 1080p at 30 fps. Switch the size and frame rate back if you want the sharpest video and can wait. Exporting has still only been tested on a computer, so if it fails on your phone, export on a computer instead.
+
+**Use Wi-Fi if you can.** The app downloads the map pictures for the next 12 seconds of video while it works on the current frame, so a good connection makes the export quicker. Stopping early can waste a little data on pictures it had already fetched.
 
 ## Good to know
 
@@ -143,6 +145,7 @@ The app rearranges itself for a phone screen:
 
 - Your files are read inside your browser. They are not uploaded, and nothing is stored on a server.
 - The position of each main place is sent to OpenStreetMap to look up its name. Untick **Look up place names** before importing to send nothing.
+- Map pictures and terrain are downloaded from Esri and Mapterhorn (or Google, if you add your own key), so those services can see which areas your video shows.
 - If you search for music, the words you type go to Openverse, and the song you pick is downloaded from where it is hosted (Jamendo or Wikimedia Commons).
 
 ## Questions
@@ -151,7 +154,7 @@ The app rearranges itself for a phone screen:
 Chrome or Edge on a computer gives the best result. Other browsers fall back to recording the preview in real time.
 
 **Why does the export take so long?**
-Each frame waits for the map to load fully, so the video is sharp. A one-minute video is 1,800 frames.
+Each frame is made only once its map pictures have loaded, so the video is sharp. A one-minute video is 1,440 frames at 24 fps and 1,800 at 30. To finish sooner, pick **720p fast**, **24 fps** or a shorter **Video length**, and use a fast connection.
 
 **The place names are wrong or too general.**
 Type over any name to fix it.
