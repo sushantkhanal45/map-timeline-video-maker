@@ -16,6 +16,7 @@ It is free, needs no account and no install. It runs in your browser.
 - An opening descent from space to where your trips are
 - Every trip drawn as a line, in date order
 - A moving point that shows how you travelled: a car, bus, train, plane, bicycle, motorbike or walking icon
+- Flights drawn as one curved line, with a plane that points the way it is flying and stays in the picture
 - A camera that eases out of each stop and into the next, with no sudden jumps
 - A stop at each main place, with its name, date and an optional photo
 - A running distance counter and a progress bar across the dates
@@ -54,11 +55,11 @@ No file yet? Download [`sample-timeline.json`](sample-timeline.json) from this p
 
 ## How your routes are drawn
 
-The video shows only what your file recorded.
+The video shows what your file recorded. The one thing it fills in is a long flight.
 
 - Google Maps Timeline saves a point every few minutes, not a continuous track. Where two points in a row are more than 2 km apart, the line stops and picks up again at the next point. Nothing is drawn across the gap, so you will not see straight lines cutting across the map.
-- A flight keeps its single line.
-- The distance counter uses the distance Google recorded for each trip, so the total stays right even where part of the line is missing.
+- A single jump of more than 300 km is taken as a flight, as when you move to another country. This works within a trip, and between the end of one trip and the start of the next when nothing was recorded in between. Flights your file already names keep their single line too.
+- The distance counter uses the distance Google recorded for each trip, so the total stays right even where part of the line is missing. A flight the app adds between two trips counts as its straight-line distance.
 
 ## Main places
 
