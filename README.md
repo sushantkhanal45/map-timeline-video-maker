@@ -12,6 +12,7 @@ It is free, needs no account and no install. It runs in your browser.
 
 ## What you get
 
+- A bold title and year, on screen from the very first frame so it works as the video's cover
 - An opening descent from space to where your trips are
 - Every trip drawn as a line, in date order
 - A moving point that shows how you travelled: a car, bus, train, plane, bicycle, motorbike or walking icon
@@ -105,7 +106,7 @@ Free-music search allows only a few searches a day from one connection. A song f
 
 ## Titles and the ending
 
-- **Title** and **Year** appear at the start and stay at the top of the video. The year fills itself in from the dates you picked.
+- **Title** and **Year** are set in heavy type with an accent bar. They are fully visible on the first frame, so that frame works as the cover when you post the video, and they stay at the top afterwards. The year fills itself in from the dates you picked.
 - **Closing line** is the last thing in the video. It starts as "More to explore"; type your own to change it, or clear it to leave it out.
 - The closing line arrives like a film title: the letters rise out of a blur one by one, a thin line draws out underneath, and the video ends on a short fade to black.
 
@@ -129,7 +130,7 @@ The app rearranges itself for a phone screen:
 - **Buttons at the bottom.** Preview, Stop and Export MP4 are always within reach.
 - **Sideways.** Turn the phone and the settings sit on the left with the preview on the right.
 
-**Exporting on a phone.** A phone starts on **720p fast** and **24 fps** (both under Timing), which make the export several times quicker than 1080p at 30 fps. Switch them back if you want the sharpest video and can wait. Exporting has still only been tested on a computer, so if it fails on your phone, export on a computer instead.
+**Exporting on a phone.** A phone starts on **720p fast** and **24 fps** (both under Timing), which make the export several times quicker than 1080p at 30 fps. Exporting at any size is also quicker than it used to be, because the app no longer waits on the map's fade effects between frames; the video looks the same. Switch the size and frame rate back if you want the sharpest video and can wait. Exporting has still only been tested on a computer, so if it fails on your phone, export on a computer instead.
 
 ## Good to know
 
